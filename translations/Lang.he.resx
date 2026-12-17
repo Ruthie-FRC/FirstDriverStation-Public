@@ -735,8 +735,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetWifiNetworks" xml:space="preserve">
-    <value>שכחת כל רשתות ה־Wi-Fi</value>
-    <comment>[AI-generated]</comment>
+    <value>מחיקת כל רשתות ה־Wi-Fi</value>
   </data>
   <data name="WifiInformation_ForgetConfirmation" xml:space="preserve">
     <value>כל רשתות ה־Wi-Fi השמורות במכשיר זה יימחקו. להמשיך?</value>
@@ -795,8 +794,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_Forget" xml:space="preserve">
-    <value>שכחת הרשת</value>
-    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
+    <value>מחיקת הרשת</value>
   </data>
   <data name="KnownWifiNetworks_LoadTimedOut" xml:space="preserve">
     <value>תם הזמן הקצוב לטעינת רשתות Wi-Fi מוכרות.</value>

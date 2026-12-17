@@ -349,7 +349,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
-    <value>נטען ({0}%)</value>
+    <value>טעון ({0}%)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charging" xml:space="preserve">
@@ -648,8 +648,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
-    <value>שכחת רשתות Wi-Fi</value>
-    <comment>[AI-generated]</comment>
+    <value>שכחת רשתות</value>
   </data>
   <data name="SettingsSync_WifiNetworksForgotten" xml:space="preserve">
     <value>רשתות ה־Wi-Fi השמורות נמחקו.</value>
